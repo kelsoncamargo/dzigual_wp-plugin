@@ -1,0 +1,132 @@
+/* Variáveis para fácil customização */
+:root {
+  --primary-color: #007bff; /* Azul para destaques */
+  --bg-light: #f9f9f9;
+  --border-color: #ddd;
+  --text-color: #333;
+  --hover-bg: #e2e2e2;
+  --transition: 0.3s ease;
+}
+
+.dog-breeds-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px; /* Adicionei padding para espaçamento interno */
+}
+
+#breed-search {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  transition: var(--transition); /* Suaviza mudanças */
+}
+
+#breed-search:focus {
+  outline: none;
+  border-color: var(
+    --primary-color
+  ); /* Destaque no focus para acessibilidade */
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.dog-breeds-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dog-breeds-list li {
+  background: var(--bg-light);
+  margin: 5px 0;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  cursor: pointer; /* Indica clicável */
+  transition: var(--transition);
+  color: var(--text-color);
+}
+
+.dog-breeds-list li:hover {
+  background: var(--hover-bg); /* Efeito hover */
+  border-color: var(--primary-color);
+}
+
+/* Paginação */
+.pagination {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.pagination a {
+  display: inline-block;
+  padding: 8px 12px;
+  margin: 0 5px;
+  background: var(--bg-light);
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  text-decoration: none;
+  color: var(--text-color);
+  transition: var(--transition);
+}
+
+.pagination a:hover {
+  background: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+/* Detalhes da raça */
+.breed-details {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background: var(--bg-light);
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+}
+
+.breed-details h2 {
+  margin-top: 0;
+  color: var(--primary-color);
+}
+
+.breed-details img {
+  max-width: 100%; /* Responsiva */
+  height: auto;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.breed-details p {
+  line-height: 1.6;
+}
+
+#back-to-list {
+  display: inline-block;
+  padding: 10px 20px;
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+#back-to-list:hover {
+  background: darken(
+    var(--primary-color),
+    10%
+  ); /* Ajuste se usar preprocessor, ou #0069d9 */
+}
+
+/* Media Queries para responsividade */
+@media (max-width: 600px) {
+  .dog-breeds-container,
+  .breed-details {
+    max-width: 100%;
+    padding: 10px;
+  }
+}

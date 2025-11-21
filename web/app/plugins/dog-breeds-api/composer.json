@@ -1,0 +1,8 @@
+{
+  "name": "kelson/dog-breeds-api",
+  "autoload": {
+    "psr-4": {
+      "DogBreedsApi\\": "src/"
+    }
+  }
+}
